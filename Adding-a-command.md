@@ -25,4 +25,6 @@ This fetcher should then be added in the ``
 # Custom paginator
 Sometimes the site API has a weird way of handling pages (does it start from 0, is it < post_count or <= post_count)?
 
+For this you can create a custom class that extends `Paginator` in `posts/paginator`.
 
+The custom fetcher and/or paginator should be defined in a separate method in the class `PostMessageFactory` in `posts/post_message/factory`
